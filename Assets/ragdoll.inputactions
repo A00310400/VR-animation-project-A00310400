@@ -1,0 +1,36 @@
+{
+    "version": 1,
+    "name": "ragdoll",
+    "maps": [
+        {
+            "name": "Ragdoll",
+            "id": "66177745-abb7-4d18-8211-e903c9efcf5b",
+            "actions": [
+                {
+                    "name": "New action",
+                    "type": "Button",
+                    "id": "bdd888ad-de8e-4af6-9698-6507cef68f3c",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "498f99c9-6097-4026-855b-739c1c5b94f0",
+                    "path": "<Keyboard>/#(R)",
+                    "interactions": "Press",
+                    "processors": "",
+                    "groups": "",
+                    "action": "New action",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
