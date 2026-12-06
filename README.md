@@ -32,7 +32,7 @@ Ragdoll
 
 <img width="555" height="315" alt="image" src="https://github.com/user-attachments/assets/8a251285-5fb1-4218-9eb0-ed20089bf0ed" />
 
-a ragdolled player
+a ragdolled player, a state entered with the R key
 
 Gameplay
 
